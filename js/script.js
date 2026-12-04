@@ -138,3 +138,174 @@
 // console.log("After Swapping: num1="+num1+", num2="+num2);
 
 // ------------------------------------------------------------------------------------------------------
+// 12. Movie Access Checker
+
+// var age = Number(window.prompt("age="));
+// var hasTicket = window.prompt("has Ticket= ... (yes,no)");
+// var access = false;
+
+// if (age >= 18 || hasTicket==="yes") {
+//     access = true;
+// }
+
+// console.log("Access granted: " + access);
+
+// ------------------------------------------------------------------------------------------------------
+// 13. Largest Number Finder
+
+// var a = Number(window.prompt("a="));
+// var b = Number(window.prompt("b="));
+// var c = Number(window.prompt("c="));
+
+// var largest = a;
+
+// if (a > b ) {
+//     if (a < c ) {
+//         largest = c;
+//     }
+// }
+// else {
+//     if (b > c ) {
+//         largest = b;
+//     }
+//     else {
+//         largest = c;
+//     }
+// }
+
+// console.log("Largest number is: " + largest);
+
+// ------------------------------------------------------------------------------------------------------
+// 14. Salary Calculator
+
+// var hours = Number(window.prompt("hours="));
+// var rate = Number(window.prompt("rate="));
+
+// var regular = 0;
+// var overtime = 0;
+// var total = 0;
+
+// if (hours > 40) {
+//     regular = 40 * rate;
+//     overtime = (hours - 40 ) * (rate * 1.5 );
+//     total = regular + overtime;
+// }
+// else {
+//     regular = total = hours * rate;
+// }
+
+// console.log("Regular: $"+regular+", Overtime: $"+overtime+", Total: $"+ total);
+
+// ------------------------------------------------------------------------------------------------------
+// 15. BMI Calculator
+
+// var weight = Number(window.prompt("weight(kg)="));
+// var height = Number(window.prompt("height(m)="));
+
+// var BMI = weight / (height**2);
+
+// var category = "";
+
+// if (BMI < 18.5) {
+//     category= "Underweight";
+// }else if (BMI >= 18.5  && BMI <= 24.9) {
+//     category = "Normal weight";
+// } else if (BMI >= 25 && BMI <= 29.9) {
+//     category = "Overweight";
+// } else if (BMI >= 30) { 
+//     category = "Obese";
+// }
+
+// if (category) {
+//     console.log("BMI: "+BMI.toFixed(2)+" - "+ category);
+// }
+
+// ------------------------------------------------------------------------------------------------------
+// 16. Shopping Cart Total
+
+// var amount = Number(window.prompt("amount ="));
+// var tax = ( amount * 10 ) / 100;
+// var discount = 0;
+// var final = amount + tax ;
+
+// if (amount > 100 ) {
+//     discount = ( amount * 5 ) / 100;
+//     final -= discount;
+// }
+
+// console.log("Subtotal: $"+amount+", Tax: $"+tax+", Discount: $"+discount+", Final: $"+ final);
+
+// ------------------------------------------------------------------------------------------------------
+// 17. ATM Simulator
+
+// var operation = Number(window.prompt("operation (1:Balance, 2:Withdraw, 3:Deposit):"));
+// var amount = 0;
+// var currentBalance = 500;
+
+// switch(operation) {
+//     case 1 :
+//         console.log("Your balance is: $"+ currentBalance);
+//         break;
+//     case 2 :
+//         amount = Number(window.prompt("amount="));
+//         if ( currentBalance >= amount) {
+//             console.log("Withdrew $"+amount+". New balance: $"+ (currentBalance - amount));
+//         }
+//         else {
+//             console.log("Amont greater than the Current Balance");
+//         }
+//         break;
+//     case 3 :
+//         amount = Number(window.prompt("amount="));
+//         console.log("Deposited $"+amount+". New balance: $"+ (currentBalance + amount));
+//         break;
+// }
+
+// ------------------------------------------------------------------------------------------------------
+// 18. FizzBuzz
+
+// var text = "";
+
+// for(var i=1 ; i <= 100; i++) {
+//     if (((i % 3) === 0) && ((i % 5) === 0)) {
+//         text += "FizzBuzz ";
+//     }
+//     else if((i % 3) === 0) {
+//         text += "Fizz ";
+//     }
+//     else if ((i % 5) === 0) {
+//         text += "Buzz ";
+//     }
+//     else {
+//         text += i + " "
+//     }
+// }
+
+// console.log(text);
+
+// ------------------------------------------------------------------------------------------------------
+// 19. Star Pattern Printer
+
+// var rows = Number(window.prompt("rows="));
+
+// for(var i=1; i <= rows ; i++) {
+//     var row = "";
+//     for (var j = 1 ; j <= i ; j++) {
+//         row += " *"; 
+//     }
+//     console.log(row);
+// }
+
+// ------------------------------------------------------------------------------------------------------
+// 20. Sum of Digits
+
+// var num = String(window.prompt("num="));
+// var total = 0;
+
+// for(var i=0; i < num.length ; i++) {
+//     total += Number(num[i]);
+// }
+
+// console.log("Sum of digits: "+ total);
+
+// ------------------------------------------------------------------------------------------------------
